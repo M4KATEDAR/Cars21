@@ -1,0 +1,19 @@
+/* Navbar */
+    nav {
+        background-color: white;
+        padding: 20px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav h2 {
+        color: #2457d6;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #222;
+        margin-left: 25px;
+    }
+ 
